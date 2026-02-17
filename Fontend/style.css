@@ -1,0 +1,394 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Corps de la page */
+body {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("image.jpg");
+    background-size: cover;
+
+
+}
+
+/* Titre */
+h1 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Conteneur principal */
+.container {
+    background: #fff;
+    width: 350px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Formulaire */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Champs input */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    margin-top: 5px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4facfe;
+}
+
+/* Bouton principal */
+input[type="submit"] {
+    margin-top: 20px;
+    padding: 12px;
+    background: #4facfe;
+    border: none;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: #3a9de8;
+}
+
+/* Texte sous le bouton */
+form p {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+form p a {
+    color: #4facfe;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+form p a:hover {
+    text-decoration: underline;
+}
+
+/* Section réseaux sociaux */
+.social-login {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.social-login p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Boutons sociaux */
+.social-login a {
+    display: block;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    transition: opacity 0.3s;
+}
+
+.social-login a:hover {
+    opacity: 0.85;
+}
+
+/* Couleurs spécifiques */
+.btn-google {
+    background: #db4437;
+}
+
+.btn-facebook {
+    background: #1877f2;
+}
+
+.btn-twitter {
+    background: #1da1f2;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .container {
+        width: 90%;
+    }
+}
+
+
+/* ===== RESET DE BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== STYLE GÉNÉRAL ===== */
+body {
+    background: #f4f6f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* TITRES */
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    color: #222;
+}
+
+/* CONTENEUR PRINCIPAL */
+.container {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* SECTIONS */
+.section {
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+    color: #444;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* LABELS */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* INPUTS & SELECT */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* MULTI SELECT */
+select[multiple] {
+    height: 120px;
+}
+
+/* CHECKBOXES */
+.section input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* BOUTON */
+button,
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background: #333;
+}
+
+/* LIENS */
+p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        margin: 15px;
+        padding: 20px;
+    }
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== FOND AVEC IMAGE ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://images.unsplash.com/photo-1521335629791-ce4aec67dd53") no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* ===== TITRE ===== */
+h1 {
+    color: white;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+/* ===== CONTAINER PRINCIPAL ===== */
+.container {
+    width: 100%;
+    max-width: 900px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* ===== SECTION ===== */
+.section {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.section:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.15);
+}
+
+.section h2 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* ===== LABEL ===== */
+label {
+    display: block;
+    margin-top: 10px;
+    color: #eee;
+    font-size: 0.9rem;
+}
+
+/* ===== INPUTS & SELECT ===== */
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+/* Effet focus */
+input:focus, select:focus {
+    box-shadow: 0 0 10px #00c3ff;
+}
+
+/* Multi select */
+select[multiple] {
+    height: 100px;
+}
+
+/* ===== CHECKBOX STYLE ===== */
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* ===== BOUTON ===== */
+button {
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(45deg, #00c3ff, #0072ff);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 114, 255, 0.6);
+}
+
+/* ===== IMAGE DE PROFIL ===== */
+#photo {
+    background: white;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon profil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Mon profil</h1>
+
+    <div class="container">
+
+        <!-- INFORMATIONS PERSONNELLES -->
+        <section class="section">
+            <h2>Informations personnelles</h2>
+
+            <label for="photo">Photo de profil :</label>
+            <input type="file" id="photo" accept="image/*">
+
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" placeholder="Votre nom">
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" placeholder="Votre prénom"> 
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" placeholder="exemple@gmail.com">
+        </section>
+
+        <!-- PRÉFÉRENCES VESTIMENTAIRES -->
+        <section class="section">
+            <h2>Préférences vestimentaires</h2>
+
+            <label for="couleurs">Couleurs préférées :</label>
+            <select id="couleurs" multiple>
+                <option>Noir</option>
+                <option>Blanc</option>
+                <option>Bleu</option>
+                <option>Rouge</option>
+                <option>Vert</option>
+                <option>Jaune</option>
+                <option>Rose</option>
+                <option></option>
+            </select>
+
+            <label for="style">Style vestimentaire :</label>
+            <select id="style">
+                <option value="">-- Choisir --</option>
+                <option>Classique</option>
+                <option>Décontracté</option>
+                <option>Chic</option>
+                <option>Sportif</option>
+                <option>Traditionnel</option>
+                <option></option>
+            </select>
+        </section>
+
+        <!-- INFORMATIONS PHYSIQUES -->
+        <section class="section">
+            <h2>Informations physiques (optionnel)</h2>
+
+            <label for="taille">Taille de vêtements :</label>
+            <select id="taille">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+                <option>XXL</option>
+            </select>
+
+            <label for="pointure">Pointure :</label>
+            <input type="number" id="pointure" placeholder="Ex : 42">
+
+            <label for="morphologie">Morphologie :</label>
+            <select id="morphologie">
+                <option>Minces</option>
+                <option>Normale</option>
+                <option>Forte</option>
+            </select>
+        </section>
+
+        <!-- PRÉFÉRENCES D'OCCASION -->
+        <section class="section">
+            <h2>Occasions fréquentes</h2>
+
+            <label>
+                <input type="checkbox"> Travail
+            </label>
+            <label>
+                <input type="checkbox"> École
+            </label>
+            <label>
+                <input type="checkbox"> Sorties
+            </label>
+            <label>
+                <input type="checkbox"> Fêtes
+            </label>
+            <label>
+                <input type="checkbox"> Sport
+            </label>
+            <label for=""></label>
+        </section>
+
+        <!-- BOUTON -->
+        <button type="submit">Enregistrer les informations</button>
+
+    </div>
+
+</body>
+</html>
