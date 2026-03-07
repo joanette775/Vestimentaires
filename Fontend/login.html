@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion - StyleAI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="stuts.css">
+</head>
+<body>
+
+<div class="register-wrapper">
+
+     <div class="register-box">
+        <h1>Connexion</h1>
+        <p class="subtitle">Heureux de vous revoir </p>
+
+        <form method="post" action="traitement_login.php">
+
+            <div class="input-group">
+                <i class="fa fa-envelope"></i>
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-group password-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="password" name="password" placeholder="Mot de passe" required>
+
+                <span class="toggle-password" onclick="togglepassword('password', this)">
+                    <i class="fa fa-eye"></i>
+                </span>
+            </div>
+
+            <button type="submit" class="btn-primary">
+                Se connecter
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            Pas encore de compte ?
+            <a href="register.html">Créer un compte</a>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

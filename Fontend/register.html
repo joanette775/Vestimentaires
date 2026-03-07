@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription - StyleAI</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Icônes -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="stuts.css">
+</head>
+<body>
+
+<div class="register-wrapper">
+
+    <div class="register-box">
+        <h1>Créer un compte</h1>
+        <p class="subtitle">Rejoignez StyleAI et découvrez votre style parfait</p>
+
+        <form id="registerForm" method="post" action="traitement.php">
+
+            <div class="input-group">
+                <i class="fa fa-user"></i>
+                <input type="text" name="nom" placeholder="Nom" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-user"></i>
+                <input type="text" name="prenom" placeholder="Prénom" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa fa-envelope"></i>
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-group password-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="password" name="password" placeholder="Mot de passe (min 6 caractères)" minlength="6" required>
+                <span class="toggle-password" onclick="togglePassword('password', this)">
+                    <i class="fa fa-eye"></i>
+                </span>
+            </div>
+
+            <div class="input-group password-group">
+                <i class="fa fa-lock"></i>
+                <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirmer le mot de passe" minlength="6" required>
+                <span class="toggle-password" onclick="togglePassword('confirm_password', this)">
+                    <i class="fa fa-eye"></i>
+                </span>
+            </div>
+
+            <small id="passwordError"></small>
+
+            <button type="submit" class="btn-primary">S'inscrire</button>
+
+        </form>
+
+        <p class="login-link">
+            Déjà un compte ? <a href="login.html">Se connecter</a>
+        </p>
+
+        <div class="divider">OU</div>
+
+        <div class="social-login">
+            <button class="btn-google"><i class="fa-brands fa-google"></i> Google</button>
+            <button class="btn-facebook"><i class="fa-brands fa-facebook-f"></i> Facebook</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
